@@ -1,6 +1,6 @@
-Welcome to the rogueinabox wiki!  
+<img src="https://raw.githubusercontent.com/rogueinabox/rogueinabox/master/rogueinabox/assets/img/amulet.jpg" alt="Amulet of Yendor" height="300">
   
-![Amulet of Yendor](https://raw.githubusercontent.com/rogueinabox/rogueinabox/master/rogueinabox/assets/img/amulet.jpg)  
+Welcome to the rogueinabox wiki!  
   
 Rogueinabox is a higly modular learning environment built around the videogame Rogue, the father of the roguelike genre.  
 It offers easy ways to interact with the game and a whole framework to build, customize and run learning agents.  
