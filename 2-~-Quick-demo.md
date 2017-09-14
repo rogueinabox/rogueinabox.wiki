@@ -16,4 +16,4 @@ pressing 'r' will reset the rogue instance
 pressing 'q' will exit
 
 example of a good run:  
-![rogue gif](https://raw.githubusercontent.com/rogueinabox/rogueinabox/master/rogueinabox/assets/good_rogue.gif)
+![rogue gif](https://raw.githubusercontent.com/rogueinabox/rogueinabox/master/rogueinabox/assets/img/good_rogue.gif)
