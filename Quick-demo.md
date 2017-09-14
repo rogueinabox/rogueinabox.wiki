@@ -5,9 +5,9 @@ Pre-trained weights are included in assets/weights.h5.
 For a quick demonstration run:
 
 ```
-. .env/bin/activate #activate the virtualenv
+. .env/bin/activate
 ./run.py -c configs/qlearner_run.cfg
-deactivate #(when done)
+deactivate
 ```
 
 With this weights the agent is far from perfect but often (not always) it manages to explore multiple rooms, navigate corridors and even descend stairs.
