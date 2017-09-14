@@ -1,6 +1,3 @@
-Save/Load
--------
-
 The qlearner agents periodically (defaults every 100000 steps) saves its progress in the assets/ folder.   
 Saved progress includes:
 - **history.pkl**  
