@@ -63,34 +63,34 @@ If a field is omitted the default value will be used.
  
 These are the config files provided, with a brief explanation: 
  
-* rboxrc   
+* **rboxrc**   
 The default config file, with comments. Starts in user mode. 
  
-* escaperoom.cfg   
+* **escaperoom.cfg**   
 Try to escape the first room
  
-* explore.cfg   
+* **explore.cfg**   
 Try to explore the first floor as much as possible 
  
-* descend.cfg   
+* **descend.cfg**   
 Try to explore and descend as much as possible 
  
-* judged.cfg   
+* **judged.cfg**   
 Same as descend.cfg, but saving scores 
  
-* qlearner_run.cfg   
+* **qlearner_run.cfg**   
 Load a trained model and use it 
  
-* plotter_run.cfg   
+* **plotter_run.cfg**   
 Plot the agent behaviour as an heatmap 
 Works only with 3 layers states 
 Makes sense only with non reshaped, no memory states 
  
-* build_history.cfg   
+* **build_history.cfg**   
 Save a raw history without training and convert 
 it later to the desired state representation 
  
-* stalkomatic.cfg   
+* **stalkomatic.cfg**   
 Build an history for supervised learning using 
 Rogomatic as the expert player 
  
