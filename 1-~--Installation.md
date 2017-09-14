@@ -36,9 +36,11 @@ Don't install pygpu, it will be installed automatically by make.
   "backend": "theano",
   "epsilon": 1e-07
 }                                                                   
-``` 
+```
+6. Rogue binaries:
+You will need a copy of Rogue binaries, check out the relevant [Wiki Section](https://github.com/rogueinabox/rogueinabox/wiki/5-~-Binaries)
 
-5. Run rogueinabox:
+6. Run rogueinabox:
 * Automatic:
 ```
 make run #will activate the virtualenv for you and use the default options
