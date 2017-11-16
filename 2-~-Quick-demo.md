@@ -1,6 +1,6 @@
 Quick demo
 ----------- 
-Pre-trained weights are included in assets/weights.h5.
+Pre-trained Theano weights are included in assets/weights.h5. Be aware that you can't use these weights with Tensorflow since they use different formats.
 
 For a quick demonstration run:
 
